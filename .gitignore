@@ -1,11 +1,11 @@
 node_modules
 .next
-out
-coverage
+/out
+/coverage
 .env
 .env.local
-data/
-public/ocr/
+/data/
+/public/ocr/
 *.tsbuildinfo
 .vercel
 .env*.local
