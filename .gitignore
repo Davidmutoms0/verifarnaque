@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+coverage
+.env
+.env.local
+data/
+public/ocr/
+*.tsbuildinfo
+.vercel
+.env*.local
+.DS_Store
+Unselected files/

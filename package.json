@@ -1,0 +1,47 @@
+{
+  "name": "verifarnaque",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VerifArnaque — assistant de prévention pour repérer les messages, liens et tentatives de fraude suspects.",
+  "scripts": {
+    "copy-ocr": "node scripts/copy-ocr-assets.mjs",
+    "predev": "node scripts/copy-ocr-assets.mjs",
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "prebuild": "node scripts/copy-ocr-assets.mjs",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@tesseract.js-data/fra": "^1.0.0",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.82.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "tesseract.js": "^5.1.1",
+    "tldts": "^7.6.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.29",
+    "jsdom": "^29.1.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}
