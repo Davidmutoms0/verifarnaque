@@ -5,6 +5,8 @@
 VerifArnaque est une application web qui aide à repérer les signes de fraude dans un message, un lien, un numéro ou une capture d'écran. Elle est conçue d'abord pour le mobile.
 Elle n'ouvre **jamais** les liens analysés et n'affirme jamais qu'un contenu est sûr. Elle fonctionne **sans aucune clé d'API**.
 
+**Site en ligne : https://verifarnaque.vercel.app**
+
 ## Démarrage rapide
 
 Prérequis : Node.js 20 ou plus récent, npm 10.
@@ -78,7 +80,7 @@ Le moteur a été évalué sur un corpus de 207 cas, avec des mesures à l'aveug
 
 ## Mise en ligne
 
-Pour Vercel et le domaine gratuit `verifarnaque.is-a.dev`, voir `docs/DEPLOIEMENT.md`.
+Le site est hébergé gratuitement sur Vercel : https://verifarnaque.vercel.app. Pour les détails et les options de nom de domaine, voir `docs/DEPLOIEMENT.md`.
 
 ## Limites connues
 

@@ -1,4 +1,8 @@
-# Mise en ligne : GitHub + Vercel + verifarnaque.is-a.dev
+# Mise en ligne : GitHub + Vercel
+
+Site en production : **https://verifarnaque.vercel.app** (adresse gratuite fournie par Vercel, HTTPS inclus).
+
+> Le projet Vercel n'est pas encore relié à GitHub. Pour que chaque `git push` redéploie le site, installez l'application Vercel pour GitHub : Vercel → Project → Settings → Git → Connect Git Repository.
 
 ## 1. Vercel (hébergement gratuit, offre « Hobby », usage non commercial)
 1. Créez un compte sur https://vercel.com avec **« Continue with GitHub »**.
@@ -8,7 +12,9 @@
    - signalements : `REPORTS_BACKEND=supabase` + `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`, après avoir exécuté `supabase/migrations/0001_init.sql`. Le stockage par fichier est volontairement désactivé sur Vercel.
 4. **Deploy**. Le site est en ligne sur `https://verifarnaque-xxxx.vercel.app`. Ensuite, chaque `git push` le redéploie automatiquement.
 
-## 2. Nom de domaine gratuit : verifarnaque.is-a.dev
+## 2. (Option) Nom de domaine gratuit : verifarnaque.is-a.dev
+
+> **Éligibilité incertaine.** Le modèle de pull request d'is-a.dev impose de certifier que le site est « lié au développement logiciel ». Un outil de prévention des arnaques destiné au grand public ne remplit probablement pas cette condition. Ne cochez cette case que si vous l'estimez honnêtement exacte. Le modèle demande aussi un moyen de contact (`email`) dans `owner`.
 1. Sur Vercel : **Project → Settings → Domains → Add**, puis saisissez `verifarnaque.is-a.dev`.
    - Désactivez la redirection vers `www.` proposée par défaut.
    - Choisissez « Continue manually » et notez la **valeur TXT** et l'**adresse A** (ou le CNAME) indiquées.
